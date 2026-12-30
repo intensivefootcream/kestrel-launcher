@@ -1,1 +1,13 @@
-cat: .gitignore: No such file or directory
+.gradle/
+.idea/
+.kotlin/
+local.properties
+**/build/
+private/
+*.jks
+*.keystore
+*.p12
+*.apk
+*.zip
+.env*
+.codex/
