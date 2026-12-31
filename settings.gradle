@@ -1,0 +1,17 @@
+pluginManagement {
+    repositories {
+        if (System.getenv('LOCAL_MAVEN')) maven { url = uri(System.getenv('LOCAL_MAVEN')) }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositories {
+        if (System.getenv('LOCAL_MAVEN')) maven { url = uri(System.getenv('LOCAL_MAVEN')) }
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = 'Kestrel'
+include ':app'
